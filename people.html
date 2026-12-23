@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en-GB" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>People · Haii Lab, Newcastle University</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="js/tailwind-config.js"></script>
+  <script src="data.js"></script>
+</head>
+<body class="font-sans selection:bg-zinc-200 selection:text-ink">
+
+  <header class="sticky top-0 z-40 bg-bone/90 backdrop-blur-md border-b border-rule">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="haii_lab.html" class="flex items-center gap-2.5 shrink-0">
+        <span class="w-2.5 h-2.5 rounded-full bg-teal"></span>
+        <span class="font-display text-xl sm:text-2xl font-medium tracking-tight">Haii Lab</span>
+        <span class="hidden sm:inline-block text-[11px] font-mono text-subtle border-l border-rule pl-2.5 ml-0.5">Newcastle University</span>
+      </a>
+      <nav class="flex items-center gap-3.5 sm:gap-6 text-[13px] overflow-x-auto">
+        <a href="haii_lab.html" class="text-muted hover:text-ink transition-colors">About</a>
+        <a href="projects.html" class="text-muted hover:text-ink transition-colors">Research</a>
+        <a href="publications.html" class="text-muted hover:text-ink transition-colors">Publications</a>
+        <a href="teaching.html" class="text-muted hover:text-ink transition-colors">Teaching</a>
+        <a href="people.html" class="text-teal font-medium">People</a>
+        <a href="lei_shi.html" class="text-muted hover:text-ink transition-colors">Dr Lei Shi</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="bg-bone border-b border-rule">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 pt-16 pb-12 sm:pt-20 sm:pb-16">
+        <p class="text-xs font-mono uppercase tracking-[0.2em] text-teal mb-2">Haii Lab Directory</p>
+        <h1 class="font-display text-4xl sm:text-6xl font-medium tracking-tight text-ink">People &amp; Researchers</h1>
+        <p class="text-base sm:text-lg text-muted max-w-3xl mt-3 leading-relaxed">
+          Lab Director, Postdoctoral Research Associate, 10 current PhD researchers, and Research Assistant, alongside completed PhDs, former visiting researchers, funded studentships, and alumni. Click any member card to inspect their research focus, connected projects, datasets, and selected papers.
+        </p>
+        <div id="teamFilterTabs" class="mt-8 inline-flex flex-wrap items-center gap-1.5 p-1 rounded-full bg-white border border-rule text-xs"></div>
+      </div>
+    </section>
+
+    <section class="bg-white border-b border-rule">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 py-16 space-y-10">
+        <div id="teamSpotlight"></div>
+        <div id="teamGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+      </div>
+    </section>
+
+    <section id="join" class="bg-bone border-b border-rule"><div id="joinContainer" class="max-w-7xl mx-auto px-5 sm:px-8 py-16 space-y-6"></div></section>
+
+    <section class="bg-white border-b border-rule">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 py-16 grid grid-cols-1 lg:grid-cols-2 gap-10">
+        <div>
+          <p class="text-xs font-mono uppercase tracking-[0.18em] text-subtle mb-2">Graduated &amp; Former Members</p>
+          <h2 class="text-ink mb-5">Completed PhD Students</h2>
+          <div id="completedPhdList" class="space-y-3 text-sm"></div>
+        </div>
+        <div>
+          <p class="text-xs font-mono uppercase tracking-[0.18em] text-subtle mb-2">Past Visits &amp; Funding</p>
+          <h2 class="text-ink mb-5">Former Visiting Scholars &amp; Studentships</h2>
+          <div id="visitingAndFundingList" class="space-y-3 text-sm"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="collaborators" class="bg-bone border-b border-rule">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 py-16">
+        <p class="text-xs font-mono uppercase tracking-[0.18em] text-teal mb-2">External Network</p>
+        <h2 class="font-display text-3xl font-medium text-ink mb-2">Collaborators</h2>
+        <p class="text-sm text-muted max-w-2xl mb-8">Academic collaborators across computing, law, design, and financial technology partnering with Haii Lab on funded projects and joint publications.</p>
+        <div id="collaboratorsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-sm"></div></div></section>
+
+    <section class="bg-white border-b border-rule">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 py-16 space-y-8">
+        <div><p class="text-xs font-mono uppercase tracking-[0.18em] text-subtle mb-1">Past Cohorts</p><h2 class="text-ink">MSc, BSc &amp; Research Intern Alumni</h2></div>
+        <div id="pastCohortsContainer" class="space-y-6 text-xs"></div>
+      </div>
+    </section>
+  
+  </main>
+
+  <footer class="bg-white border-t border-rule">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 py-9 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-subtle">
+      <span>© 2026 Haii Lab (Human-AI Interaction Lab) · School of Computing, Urban Sciences Building, Newcastle Helix, NE4 5TG, UK</span>
+      <div class="flex flex-wrap items-center gap-5">
+        <a href="haii_lab.html" class="hover:text-teal">About</a>
+        <a href="projects.html" class="hover:text-teal">Research</a>
+        <a href="publications.html" class="hover:text-teal">Publications</a>
+        <a href="teaching.html" class="hover:text-teal">Teaching</a>
+        <a href="people.html" class="hover:text-teal">People</a>
+        <a href="lei_shi.html" class="hover:text-teal">Dr Lei Shi</a>
+        <a href="https://profiles.ncl.ac.uk/lei.shi" target="_blank" rel="noopener noreferrer" class="hover:text-teal">Newcastle Profile</a>
+      </div>
+    </div>
+  </footer>
+  <div id="toast" class="fixed bottom-6 right-6 z-50 hidden rounded-full bg-teal text-white px-4 py-2 text-xs shadow-md">
+    <span id="toastText"></span>
+  </div>
+
+  <div id="projectDrawer" class="fixed inset-0 z-50 hidden justify-end backdrop" role="dialog" aria-modal="true">
+    <div class="w-full max-w-xl bg-white h-full overflow-y-auto drawer-enter shadow-2xl border-l border-rule flex flex-col">
+      <div class="h-20 bg-bone border-b border-rule flex items-center justify-between px-7 shrink-0">
+        <span id="drawerPlaceholder" class="text-[11px] font-mono uppercase tracking-wider text-subtle"></span>
+        <div class="flex items-center gap-2">
+          <button id="prevProjectBtn" type="button" class="w-8 h-8 rounded-full bg-white border border-rule text-muted hover:text-ink hover:border-teal flex items-center justify-center"><i data-lucide="chevron-left" class="w-4 h-4"></i></button>
+          <button id="nextProjectBtn" type="button" class="w-8 h-8 rounded-full bg-white border border-rule text-muted hover:text-ink hover:border-teal flex items-center justify-center"><i data-lucide="chevron-right" class="w-4 h-4"></i></button>
+          <button id="closeDrawerBtn" type="button" class="w-8 h-8 rounded-full bg-teal text-white hover:bg-teal-800 flex items-center justify-center"><i data-lucide="x" class="w-4 h-4"></i></button>
+        </div>
+      </div>
+      <div class="p-7 sm:p-8 space-y-6 flex-1">
+        <div class="space-y-2">
+          <p id="drawerMeta" class="text-xs font-mono text-teal"></p>
+          <h3 id="drawerTitle" class="font-display text-3xl font-medium text-ink leading-snug"></h3>
+          <div id="drawerTags" class="flex flex-wrap gap-1.5 pt-1"></div>
+        </div>
+        <p id="drawerLead" class="text-sm sm:text-base text-muted leading-relaxed"></p>
+        <div id="drawerContributorsWrap" class="hidden space-y-2">
+          <p class="text-[11px] font-mono uppercase tracking-wider text-subtle">Lab Contributors</p>
+          <div id="drawerContributors" class="flex flex-wrap gap-2"></div>
+        </div>
+        <div class="space-y-2.5">
+          <p class="text-[11px] font-mono uppercase tracking-wider text-subtle">Key Outcomes</p>
+          <ul id="drawerOutcomes" class="space-y-2 text-sm text-ink list-disc pl-4"></ul>
+        </div>
+        <div id="drawerLinks" class="pt-4 border-t border-rule flex flex-wrap gap-2 text-xs"></div>
+      </div>
+    </div>
+  </div>
+  <div id="memberDrawer" class="fixed inset-0 z-50 hidden justify-end backdrop" role="dialog" aria-modal="true">
+    <div class="w-full max-w-xl bg-white h-full overflow-y-auto drawer-enter shadow-2xl border-l border-rule flex flex-col">
+      <div class="bg-bone border-b border-rule px-7 py-6 flex items-start justify-between gap-4 shrink-0">
+        <div class="flex items-center gap-4">
+          <div id="memberAvatar" class="w-14 h-14 rounded-2xl flex items-center justify-center font-display text-xl font-medium text-white shrink-0"></div>
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <h3 id="memberName" class="font-display text-2xl sm:text-3xl font-medium text-ink leading-tight"></h3>
+              <span id="memberBadge" class="hidden px-2.5 py-0.5 rounded-full text-[10px] font-mono uppercase tracking-wider bg-teal text-white"></span>
+            </div>
+            <p id="memberRole" class="text-xs font-mono text-teal mt-1"></p>
+            <p id="memberAffil" class="text-xs text-subtle mt-0.5"></p>
+          </div>
+        </div>
+        <button id="closeMemberDrawerBtn" type="button" class="w-8 h-8 rounded-full bg-teal text-white hover:bg-teal-800 flex items-center justify-center shrink-0"><i data-lucide="x" class="w-4 h-4"></i></button>
+      </div>
+      <div id="memberDrawerBody" class="p-7 sm:p-8 space-y-6 flex-1 text-sm leading-relaxed text-muted"></div>
+    </div>
+  </div>
+  <script src="js/common.js"></script>
+  <script src="js/people.js"></script>
+</body>
+</html>

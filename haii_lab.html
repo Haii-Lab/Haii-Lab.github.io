@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en-GB" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About · Haii Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="js/tailwind-config.js"></script>
+  <script src="data.js"></script>
+</head>
+<body class="font-sans selection:bg-teal/15 selection:text-ink">
+
+  <header class="sticky top-0 z-40 bg-bone/90 backdrop-blur-md border-b border-rule">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="haii_lab.html" class="flex items-center gap-2.5 shrink-0">
+        <span class="w-2.5 h-2.5 rounded-full bg-teal"></span>
+        <span class="font-display text-xl sm:text-2xl font-medium tracking-tight">Haii Lab</span>
+        <span class="hidden sm:inline-block text-[11px] font-mono text-subtle border-l border-rule pl-2.5 ml-0.5">Newcastle University</span>
+      </a>
+      <nav class="flex items-center gap-3.5 sm:gap-6 text-[13px] overflow-x-auto">
+        <a href="haii_lab.html" class="text-teal font-medium">About</a>
+        <a href="projects.html" class="text-muted hover:text-ink transition-colors">Research</a>
+        <a href="publications.html" class="text-muted hover:text-ink transition-colors">Publications</a>
+        <a href="teaching.html" class="text-muted hover:text-ink transition-colors">Teaching</a>
+        <a href="people.html" class="text-muted hover:text-ink transition-colors">People</a>
+        <a href="lei_shi.html" class="text-muted hover:text-ink transition-colors">Dr Lei Shi</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero with interactive constellation + architectural HCAI orbital diagram -->
+    <section class="relative overflow-hidden border-b border-rule">
+      <canvas id="constellation" class="absolute inset-0 w-full h-full opacity-55 cursor-crosshair"></canvas>
+      <div class="relative max-w-7xl mx-auto px-5 sm:px-8 pt-14 pb-16 sm:pt-20 sm:pb-22 pointer-events-none">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+          <div class="lg:col-span-7 space-y-6 pointer-events-auto">
+            <p class="text-xs font-mono uppercase tracking-[0.2em] text-teal">Human-AI Interaction Lab · School of Computing, Newcastle University</p>
+            <h1 class="font-display text-4xl sm:text-6xl font-medium tracking-[-0.025em] leading-[1.1] text-ink">
+              Linking trustworthy systems, co-creation, and human agency through interaction.
+            </h1>
+            <p class="text-base sm:text-lg text-muted leading-relaxed max-w-2xl">
+              Haii Lab is an interdisciplinary research group in the School of Computing, Newcastle University. Founded at Durham University in 2019 and based at Newcastle Helix since 2022, the lab is directed by <a href="lei_shi.html" class="font-medium text-ink underline decoration-teal/40 underline-offset-4 hover:text-teal">Dr Lei Shi</a> and brings together postdoctoral fellows, doctoral researchers, research assistants, and visiting scholars working at the intersection of human-computer interaction, artificial intelligence, security, education, and creative practice.
+            </p>
+            <div class="pt-1 flex flex-wrap items-center gap-3 text-sm">
+              <a href="projects.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-teal text-white font-medium hover:bg-teal-800 transition-colors"><span>Explore research</span><i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+              <a href="people.html" class="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white border border-rule text-ink hover:border-teal transition-colors"><span>Meet the team</span><i data-lucide="users" class="w-4 h-4 text-teal"></i></a>
+            </div>
+          </div>
+
+          <!-- Architectural Orbital Diagram -->
+          <div class="lg:col-span-5 pointer-events-auto">
+            <div class="rounded-2xl bg-white/90 backdrop-blur-sm border border-rule p-5 sm:p-6">
+              <div class="flex items-center justify-between mb-2">
+                <span class="text-[11px] font-mono uppercase tracking-[0.16em] text-subtle">Lab Architecture</span>
+                <span class="text-[11px] font-mono text-subtle">HCAI × 4 Pillars</span>
+              </div>
+              <svg viewBox="0 0 400 320" class="w-full h-auto" role="img" aria-label="Orbital diagram showing Human Agency at the centre, surrounded by four research pillars and three scientific disciplines">
+                <!-- Concentric rings -->
+                <circle cx="200" cy="160" r="132" fill="none" stroke="#E4E4E7" stroke-width="1" stroke-dasharray="4 4" />
+                <circle cx="200" cy="160" r="88" fill="#FAFAFA" stroke="#D4D4D8" stroke-width="1.2" />
+                <!-- Connecting spokes -->
+                <line x1="200" y1="160" x2="112" y2="96" stroke="#A1A1AA" stroke-width="1" />
+                <line x1="200" y1="160" x2="288" y2="96" stroke="#A1A1AA" stroke-width="1" />
+                <line x1="200" y1="160" x2="112" y2="224" stroke="#A1A1AA" stroke-width="1" />
+                <line x1="200" y1="160" x2="288" y2="224" stroke="#A1A1AA" stroke-width="1" />
+                <!-- Outer discipline tags -->
+                <g font-family="JetBrains Mono, monospace" font-size="9.5" fill="#52525B">
+                  <rect x="150" y="16" width="100" height="22" rx="11" fill="#FFFFFF" stroke="#E4E4E7" />
+                  <text x="200" y="30.5" text-anchor="middle">DATA SCIENCE</text>
+
+                  <rect x="18" y="149" width="84" height="22" rx="11" fill="#FFFFFF" stroke="#E4E4E7" />
+                  <text x="60" y="163.5" text-anchor="middle">DESIGN</text>
+
+                  <rect x="292" y="149" width="96" height="22" rx="11" fill="#FFFFFF" stroke="#E4E4E7" />
+                  <text x="340" y="163.5" text-anchor="middle">BEHAVIOURAL</text>
+
+                  <rect x="132" y="282" width="136" height="22" rx="11" fill="#FFFFFF" stroke="#E4E4E7" />
+                  <text x="200" y="296.5" text-anchor="middle">ELS GROUNDING</text>
+                </g>
+                <!-- Four Pillar Nodes -->
+                <g font-family="Inter, sans-serif">
+                  <rect x="46" y="72" width="128" height="44" rx="10" fill="#FFFFFF" stroke="#18181B" stroke-width="1.2" />
+                  <text x="110" y="90" text-anchor="middle" font-size="9.5" font-family="JetBrains Mono, monospace" fill="#71717A">PILLAR I</text>
+                  <text x="110" y="105" text-anchor="middle" font-size="10.5" font-weight="600" fill="#18181B">Security &amp; Privacy</text>
+
+                  <rect x="226" y="72" width="128" height="44" rx="10" fill="#FFFFFF" stroke="#18181B" stroke-width="1.2" />
+                  <text x="290" y="90" text-anchor="middle" font-size="9.5" font-family="JetBrains Mono, monospace" fill="#71717A">PILLAR II</text>
+                  <text x="290" y="105" text-anchor="middle" font-size="10.5" font-weight="600" fill="#18181B">AI Co-Creation</text>
+
+                  <rect x="46" y="204" width="128" height="44" rx="10" fill="#FFFFFF" stroke="#18181B" stroke-width="1.2" />
+                  <text x="110" y="222" text-anchor="middle" font-size="9.5" font-family="JetBrains Mono, monospace" fill="#71717A">PILLAR III</text>
+                  <text x="110" y="237" text-anchor="middle" font-size="10.5" font-weight="600" fill="#18181B">Multimodal UX</text>
+
+                  <rect x="226" y="204" width="128" height="44" rx="10" fill="#FFFFFF" stroke="#18181B" stroke-width="1.2" />
+                  <text x="290" y="222" text-anchor="middle" font-size="9.5" font-family="JetBrains Mono, monospace" fill="#71717A">PILLAR IV</text>
+                  <text x="290" y="237" text-anchor="middle" font-size="10.5" font-weight="600" fill="#18181B">Motivation &amp; Play</text>
+                </g>
+                <!-- Centre Human Agency core -->
+                <circle cx="200" cy="160" r="40" fill="#18181B" />
+                <text x="200" y="156" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" font-weight="600" fill="#FFFFFF">Human</text>
+                <text x="200" y="170" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" font-weight="600" fill="#FFFFFF">Agency</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vision & Mission + Visual Methodology Diagrams + Data-Driven Research Distribution -->
+    <section id="vision-mission" class="bg-white border-b border-rule">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 py-16 sm:py-20 space-y-10">
+        <!-- Vision & Mission cards -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8">
+          <article class="rounded-2xl bg-bone border border-rule p-7 sm:p-8 space-y-3">
+            <div class="flex items-center justify-between">
+              <p class="text-xs font-mono uppercase tracking-[0.18em] text-subtle">01 · Vision</p>
+              <i data-lucide="compass" class="w-4 h-4 text-subtle"></i>
+            </div>
+            <h2 class="text-ink">Trustworthy, empowering AI that preserves human agency.</h2>
+            <p class="text-sm text-muted leading-relaxed">
+              As AI moves into high-stakes and everyday life, its promise is tempered by bias, opacity, and privacy risks that erode public confidence and distribute harm unevenly. We envision equitable, resilient, and human-centred AI ecosystems that uphold human agency, support creativity, and enhance wellbeing across cybersecurity, education, healthcare and wellbeing, civic and public policy, culture and media, and music and art.
+            </p>
+          </article>
+          <article class="rounded-2xl bg-bone border border-rule p-7 sm:p-8 space-y-3">
+            <div class="flex items-center justify-between">
+              <p class="text-xs font-mono uppercase tracking-[0.18em] text-subtle">02 · Mission</p>
+              <i data-lucide="layers" class="w-4 h-4 text-subtle"></i>
+            </div>
+            <h2 class="text-ink">Designing and empirically evaluating Human-Centred AI in context.</h2>
+            <p class="text-sm text-muted leading-relaxed">
+              We combine data science, design science, and behavioural science with ethical, legal, and societal (ELS) grounding to build safe, interactive, and human-steerable systems. Rather than treating AI as a standalone artefact, we study how it works alongside people, behaviours, and cultural practices across <a href="projects.html" class="link-clean font-medium">four research pillars and six application domains</a>, so technology strengthens human judgement, learning, and creativity rather than displacing them.
+            </p>
+          </article>
+        </div>
+
+        <!-- Visual Framework: 3 Monochrome Architectural Diagrams -->
+        <div class="rounded-2xl bg-bone border border-rule p-6 sm:p-8 space-y-6">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+            <div>
+              <p class="text-xs font-mono uppercase tracking-[0.18em] text-subtle mb-1">Approach &amp; Methodology</p>
+              <h3 class="text-ink">Human-Centred AI (HCAI) Visual Framework</h3>
+            </div>
+            <p class="text-xs text-subtle">How responsibility, discipline synthesis, and human-in-the-loop workflows fit together</p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+            <!-- Diagram 1: Holistic Responsibility Triangle -->
+            <div class="rounded-xl bg-white border border-rule p-5 flex flex-col justify-between space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="text-[11px] font-mono uppercase tracking-wider text-subtle">01 · Holistic Responsibility</span>
+              </div>
+              <svg viewBox="0 0 280 185" class="w-full h-auto" role="img" aria-label="Inverted responsibility triangle aligning Cultural, Organisational, and Technical dimensions around Responsible AI">
+                <!-- Outer inverted triangle divided into 3 facets -->
+                <polygon points="140,165 30,22 250,22" fill="#FAFAFA" stroke="#18181B" stroke-width="1.3" />
+                <polygon points="140,165 85,93 195,93" fill="#18181B" />
+                <line x1="85" y1="93" x2="140" y2="22" stroke="#D4D4D8" stroke-width="1" />
+                <line x1="195" y1="93" x2="140" y2="22" stroke="#D4D4D8" stroke-width="1" />
+                <text x="140" y="52" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" font-weight="600" fill="#18181B">Cultural</text>
+                <text x="140" y="65" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#71717A">Mindset &amp; values</text>
+                <text x="90" y="128" text-anchor="end" font-family="Inter, sans-serif" font-size="10" font-weight="600" fill="#18181B" transform="translate(-8,-10)">Org.</text>
+                <text x="190" y="128" text-anchor="start" font-family="Inter, sans-serif" font-size="10" font-weight="600" fill="#18181B" transform="translate(8,-10)">Tech.</text>
+                <text x="140" y="114" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5" font-weight="600" fill="#FFFFFF">Responsible</text>
+                <text x="140" y="127" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5" font-weight="600" fill="#FFFFFF">AI</text>
+              </svg>
+              <p class="text-xs text-muted leading-relaxed">Aligning cultural mindset, organisational objectives, and technical engineering around ELS accountability.</p>
+            </div>
+
+            <!-- Diagram 2: Nested HCAI Scope -->
+            <div class="rounded-xl bg-white border border-rule p-5 flex flex-col justify-between space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="text-[11px] font-mono uppercase tracking-wider text-subtle">02 · HCAI Scope</span>
+              </div>
+              <svg viewBox="0 0 280 185" class="w-full h-auto" role="img" aria-label="Nested framework diagram showing overlap of Human-Centred Design, HCAI, and Machine Learning Research">
+                <!-- Machine Learning Research base box -->
+                <rect x="16" y="42" width="248" height="128" rx="8" fill="#FAFAFA" stroke="#71717A" stroke-width="1.2" />
+                <text x="140" y="160" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#52525B">MACHINE LEARNING RESEARCH</text>
+                <!-- Human-Centred Design overlapping box -->
+                <rect x="34" y="16" width="194" height="86" rx="8" fill="none" stroke="#18181B" stroke-width="1.4" stroke-dasharray="4 3" />
+                <text x="131" y="30" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="500" fill="#18181B">HUMAN-CENTRED DESIGN</text>
+                <!-- HCAI intersection hatch -->
+                <rect x="44" y="48" width="174" height="48" rx="6" fill="#E4E4E7" fill-opacity="0.7" stroke="#18181B" stroke-width="1.2" />
+                <text x="131" y="64" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" font-weight="600" fill="#18181B">HCAI</text>
+                <text x="131" y="79" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.8" fill="#52525B">Usability · Adaptability · Agency</text>
+                <!-- Inner ML blocks -->
+                <rect x="28" y="106" width="106" height="36" rx="5" fill="#FFFFFF" stroke="#D4D4D8" />
+                <text x="81" y="127" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.8" fill="#18181B">Algorithms &amp; Models</text>
+                <rect x="146" y="106" width="106" height="36" rx="5" fill="#FFFFFF" stroke="#D4D4D8" />
+                <text x="199" y="127" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.8" fill="#18181B">Applied Systems</text>
+              </svg>
+              <p class="text-xs text-muted leading-relaxed">Connecting foundational ML algorithms and optimisation with human-centred design and real-world usability.</p>
+            </div>
+
+            <!-- Diagram 3: Co-Adaptation Workflow -->
+            <div class="rounded-xl bg-white border border-rule p-5 flex flex-col justify-between space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="text-[11px] font-mono uppercase tracking-wider text-subtle">03 · Human-in-the-Loop</span>
+              </div>
+              <svg viewBox="0 0 280 185" class="w-full h-auto" role="img" aria-label="Flowchart showing Human Aspect guiding Training Data, ML Learning Loop, and Deployed Model">
+                <!-- Human Aspect top node -->
+                <rect x="82" y="18" width="116" height="30" rx="15" fill="#18181B" />
+                <text x="140" y="36.5" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" font-weight="600" fill="#FFFFFF">Human Aspect</text>
+                <!-- Dashed guidance arrows -->
+                <line x1="115" y1="48" x2="52" y2="96" stroke="#71717A" stroke-width="1" stroke-dasharray="3 3" />
+                <line x1="140" y1="48" x2="140" y2="92" stroke="#71717A" stroke-width="1" stroke-dasharray="3 3" />
+                <line x1="165" y1="48" x2="228" y2="96" stroke="#71717A" stroke-width="1" stroke-dasharray="3 3" />
+                <!-- Pipeline boxes -->
+                <rect x="14" y="100" width="76" height="44" rx="7" fill="#FAFAFA" stroke="#18181B" stroke-width="1.2" />
+                <text x="52" y="119" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.2" font-weight="600" fill="#18181B">Training</text>
+                <text x="52" y="132" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.2" fill="#52525B">Data</text>
+
+                <circle cx="140" cy="122" r="24" fill="#FFFFFF" stroke="#18181B" stroke-width="1.3" />
+                <text x="140" y="119" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.8" font-weight="600" fill="#18181B">ML</text>
+                <text x="140" y="131" text-anchor="middle" font-family="Inter, sans-serif" font-size="8" fill="#52525B">learning</text>
+
+                <rect x="190" y="100" width="76" height="44" rx="7" fill="#FAFAFA" stroke="#18181B" stroke-width="1.2" />
+                <text x="228" y="119" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.2" font-weight="600" fill="#18181B">Deployed</text>
+                <text x="228" y="132" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.2" fill="#52525B">Model</text>
+
+                <!-- Pipeline arrows -->
+                <line x1="90" y1="122" x2="112" y2="122" stroke="#18181B" stroke-width="1.2" />
+                <polygon points="112,119 116,122 112,125" fill="#18181B" />
+                <line x1="164" y1="122" x2="186" y2="122" stroke="#18181B" stroke-width="1.2" />
+                <polygon points="186,119 190,122 186,125" fill="#18181B" />
+
+                <!-- Co-adaptation feedback line -->
+                <path d="M 228 144 Q 140 176 52 144" fill="none" stroke="#A1A1AA" stroke-width="1.1" />
+                <polygon points="55,142 51,143 53,147" fill="#A1A1AA" />
+                <text x="140" y="170" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" fill="#71717A">CO-ADAPTATION FEEDBACK</text>
+              </svg>
+              <p class="text-xs text-muted leading-relaxed">Modelling human behaviour explicitly across data curation, iterative learning, and situated deployment.</p>
+            </div>
+          </div>
+
+          <!-- Three Discipline Cards -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2 border-t border-rule text-sm">
+            <div class="rounded-xl bg-white border border-rule p-5 space-y-1.5">
+              <p class="text-xs font-mono text-subtle">Data Science</p>
+              <p class="font-medium text-ink">Empirical Evidence &amp; Evaluation</p>
+              <p class="text-xs text-muted leading-relaxed">Measuring bias, privacy risks, reliability, and real-world system performance across training data, models, and deployment.</p>
+            </div>
+            <div class="rounded-xl bg-white border border-rule p-5 space-y-1.5">
+              <p class="text-xs font-mono text-subtle">Design Science</p>
+              <p class="font-medium text-ink">Interactive &amp; Steerable Systems</p>
+              <p class="text-xs text-muted leading-relaxed">Re-framing ML workflows around situated human practices, building transparent interfaces that support co-adaptation.</p>
+            </div>
+            <div class="rounded-xl bg-white border border-rule p-5 space-y-1.5">
+              <p class="text-xs font-mono text-subtle">Behavioural Science</p>
+              <p class="font-medium text-ink">Agency, Trust &amp; Context</p>
+              <p class="text-xs text-muted leading-relaxed">Studying how people perceive, contest, rely on, and learn with AI across diverse social and cultural contexts.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Live Data-Driven Portfolio Snapshot (directly from data.js) -->
+        <div class="rounded-2xl bg-bone border border-rule p-6 sm:p-8 space-y-5">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+            <div>
+              <p class="text-xs font-mono uppercase tracking-[0.18em] text-subtle mb-1">Research Portfolio Snapshot</p>
+              <h3 class="text-ink">Where Our Projects Sit Across Four Pillars &amp; Six Domains</h3>
+            </div>
+            <a href="projects.html" class="inline-flex items-center gap-1.5 text-xs font-medium text-ink hover:underline shrink-0"><span>Open interactive atlas</span><i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="rounded-xl bg-white border border-rule p-5 space-y-3">
+              <p class="text-[11px] font-mono uppercase tracking-wider text-subtle">By Research Pillar</p>
+              <div id="overviewPillarBars" class="space-y-3"></div>
+            </div>
+            <div class="rounded-xl bg-white border border-rule p-5 space-y-3">
+              <p class="text-[11px] font-mono uppercase tracking-wider text-subtle">By Application Domain</p>
+              <div id="overviewDomainBars" class="space-y-2.5"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="news" class="bg-bone border-b border-rule">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 py-20 sm:py-24">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+          <div class="space-y-1.5">
+            <p class="text-xs font-mono uppercase tracking-[0.2em] text-teal">03 · News &amp; Updates</p>
+            <h2 class="font-display text-4xl sm:text-5xl font-medium tracking-tight text-ink">Latest from the Lab</h2>
+          </div>
+          <a href="projects.html" class="inline-flex items-center gap-1.5 text-sm font-medium text-teal hover:underline shrink-0"><span>Browse research</span><i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+        </div>
+        <ol id="newsList" class="divide-y divide-rule border-t border-b border-rule bg-white/60 rounded-2xl px-5 sm:px-8"></ol>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-white border-t border-rule">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 py-9 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-subtle">
+      <span>© 2026 Haii Lab (Human-AI Interaction Lab) · School of Computing, Urban Sciences Building, Newcastle Helix, NE4 5TG, UK</span>
+      <div class="flex flex-wrap items-center gap-5">
+        <a href="haii_lab.html" class="hover:text-teal">About</a>
+        <a href="projects.html" class="hover:text-teal">Research</a>
+        <a href="publications.html" class="hover:text-teal">Publications</a>
+        <a href="teaching.html" class="hover:text-teal">Teaching</a>
+        <a href="people.html" class="hover:text-teal">People</a>
+        <a href="lei_shi.html" class="hover:text-teal">Dr Lei Shi</a>
+        <a href="https://profiles.ncl.ac.uk/lei.shi" target="_blank" rel="noopener noreferrer" class="hover:text-teal">Newcastle Profile</a>
+      </div>
+    </div>
+  </footer>
+  <div id="toast" class="fixed bottom-6 right-6 z-50 hidden rounded-full bg-teal text-white px-4 py-2 text-xs shadow-md">
+    <span id="toastText"></span>
+  </div>
+  <script src="js/common.js"></script>
+  <script src="js/overview.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+html { font-size: 15px; }
+body {
+  background-color: #FAFAFA;
+  color: #18181B;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Balanced, clean type scale: tighter contrast between largest and smallest text */
+h1 { font-size: clamp(1.75rem, 2.6vw, 2.25rem) !important; line-height: 1.22 !important; letter-spacing: -0.02em !important; font-weight: 600 !important; }
+h2 { font-size: clamp(1.3rem, 1.8vw, 1.6rem) !important; line-height: 1.3 !important; letter-spacing: -0.015em !important; font-weight: 600 !important; }
+h3 { font-size: 1.08rem !important; line-height: 1.38 !important; font-weight: 600 !important; }
+.text-\[10px\], .text-\[11px\] { font-size: 0.78rem !important; }
+
+/* Links */
+.link-clean {
+  color: #18181B;
+  text-decoration: underline;
+  text-decoration-color: rgba(24, 24, 27, 0.35);
+  text-underline-offset: 3px;
+}
+.link-clean:hover { text-decoration-color: #18181B; }
+
+/* Drawers, cards, and interactive atlas visuals */
+.backdrop { background-color: rgba(24, 24, 27, 0.2); backdrop-filter: blur(4px); }
+.drawer-enter { animation: slideIn 220ms cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+@keyframes slideIn {
+  from { transform: translateX(28px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+.work-card { transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease; }
+.work-card:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(24, 24, 27, 0.05); border-color: #71717A; }
+.paper-flash { animation: flashHighlight 1.6s ease; }
+@keyframes flashHighlight {
+  0% { background-color: rgba(24, 24, 27, 0.08); }
+  100% { background-color: transparent; }
+}
+.atlas-ribbon, .kg-edge { fill: none; stroke-linecap: round; transition: stroke-opacity 220ms ease, stroke-width 220ms ease; cursor: pointer; }
+.atlas-node, .kg-node { cursor: pointer; transition: opacity 220ms ease; }
+.atlas-dot { transition: transform 180ms ease; cursor: pointer; }
+.atlas-dot:hover { transform: scale(1.4); }
+.matrix-axis-dim { opacity: 0.32; }

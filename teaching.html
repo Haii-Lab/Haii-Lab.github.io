@@ -1,174 +1,134 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en-GB" class="scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
-    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
-    <link rel="icon" type="image/png" href="assets/images/favicon-32x32.png" sizes="32x32">
-    <link rel="icon" type="image/png" href="assets/images/favicon-16x16.png" sizes="16x16">
-    <meta name="description" content="Teaching | Haii Lab | Newcastle">
-
-    <title>Teaching</title>
-    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
-    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap-grid.min.css">
-    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap-reboot.min.css">
-    <link rel="stylesheet" href="assets/tether/tether.min.css">
-    <link rel="stylesheet" href="assets/dropdown/css/style.css">
-    <link rel="stylesheet" href="assets/theme/css/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teaching · Haii Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="js/tailwind-config.js"></script>
+  <script src="data.js"></script>
 </head>
+<body class="font-sans selection:bg-zinc-200 selection:text-ink">
 
-<body>
-    <header class="top-nav">
-        <nav class="navbar navbar-expand navbar-dropdown align-items-center navbar-fixed-top navbar-toggleable-sm">
-            <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-                <div class="hamburger">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
-            </button>
-            <div class="menu-logo">
-                <div class="navbar-brand">
-                    <span class="navbar-caption-wrap"><a class="navbar-caption" href="index.html"><img src="assets/images/logo-haii-hori-white.svg" style="width:150px;"></a></span>
-                </div>
-            </div>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav nav-dropdown nav-right" data-app-modern-menu="true">
-                    <li class="nav-item"><a class="nav-link link text-white" href="index.html">Home</a></li>
-                    <li class="nav-item"><a class="nav-link link text-white" href="team.html">Team</a></li>
-                    <li class="nav-item"><a class="nav-link link text-white" href="projects.html">Projects</a></li>
-                    <li class="nav-item"><a class="nav-link link text-white" href="publications.html">Publications</a></li>
-                    <li class="nav-item"><a class="nav-link link text-white" href="teaching.html">Teaching</a></li>
-                    <li class="nav-item"><a class="nav-link link text-white" href="contact.html">Contact</a></li>
-                </ul>
-            </div>
-        </nav>
-    </header>
+  <header class="sticky top-0 z-40 bg-bone/90 backdrop-blur-md border-b border-rule">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="haii_lab.html" class="flex items-center gap-2.5 shrink-0">
+        <span class="w-2.5 h-2.5 rounded-full bg-teal"></span>
+        <span class="font-display text-xl sm:text-2xl font-medium tracking-tight">Haii Lab</span>
+        <span class="hidden sm:inline-block text-[11px] font-mono text-subtle border-l border-rule pl-2.5 ml-0.5">Newcastle University</span>
+      </a>
+      <nav class="flex items-center gap-3.5 sm:gap-6 text-[13px] overflow-x-auto">
+        <a href="haii_lab.html" class="text-muted hover:text-ink transition-colors">About</a>
+        <a href="projects.html" class="text-muted hover:text-ink transition-colors">Research</a>
+        <a href="publications.html" class="text-muted hover:text-ink transition-colors">Publications</a>
+        <a href="teaching.html" class="text-teal font-medium">Teaching</a>
+        <a href="people.html" class="text-muted hover:text-ink transition-colors">People</a>
+        <a href="lei_shi.html" class="text-muted hover:text-ink transition-colors">Dr Lei Shi</a>
+      </nav>
+    </div>
+  </header>
 
-    <h1 class="page-title">Teaching</h1>
-
-        <section>
-        <div class="container">
-            <div class="card mb-3">
-                <div class="row mb-5">
-                    <div class="col-lg-4 col-12">
-                        <h3>CSC8611 : Human-Artificial Intelligence (AI) Interaction &amp; Futures</h3>
-                    </div>
-                    <div class="col-lg-8 col-12">
-                        <p>Designed as a postgraduate-level module, it focuses on the critical and responsible design and evaluation of AI technologies, with a particular emphasis on human-AI interactions. It aims to provide MSc HCI students with a cross-disciplinary foundation and the advanced skills to effectively utilise and critically evaluate the impact of Human-AI Interaction (HAII) concepts and technologies within diverse ecosystems.</p>
-                        <h5>Key Topics</h5>
-                        <ul>
-                            <li>Human-centred approach to human-AI interaction design</li>
-                            <li>Cognitive and behavioural models</li>
-                            <li>Designing explainable and transparent AI</li>
-                            <li>Ethical, societal, and legal implications in human-AI interaction</li>
-                            <li>Interaction design for AI-powered systems</li>
-                            <li>Multimodal interaction with AI</li>
-                            <li>AI in collaborative and assistive contexts</li>
-                            <li>Emerging trends in human-AI interaction</li>
-                        </ul>
-                        <h5>Expected Learning Cutcomes</h5>
-                        <ul>
-                            <li>To have a good understanding of the theoretical foundations of human-AI interaction, including human-centred design, cognitive models, and user behaviour in AI contexts.</li>
-                            <li>To be able to comprehend AI ethics and responsibilities, including ethical, societal and legal considerations in human-AI systems, such as fairness, transparency, bias mitigation, and user privacy.</li>
-                            <li>To be able to identify challenges in designing AI systems for trust, explainability, and usability across different domains and user groups.</li>
-                            <li>To gain knowledge of current trends in human-AI interaction, including multimodal interfaces, adaptive systems, and collaborative AI.</li>
-                            <li>To be able to apply human-centred design methodologies to create intuitive, inclusive, and user-friendly AI systems.</li>
-                            <li>To be able to use evaluation frameworks and usability testing to assess AI systems for interaction quality, trust, and ethical, societal, and legal implications.</li>
-                            <li>To be able to perform effective user research to gather insights on user needs, behaviours, and expectations when interacting with AI technologies.</li>
-                            <li>To be able to address specific human-AI interaction challenges, such as explainability, trust-building, and reducing cognitive load.</li>
-                        </ul>
-                        <p><a target="_blank" href="https://www.ncl.ac.uk/module-catalogue/module.php?code=CSC8611">Link</a> to NU module catelogue.</p>
-                    </div>
-                </div>
-            </div>
-            <hr>
-        </div>
+  <main>
+    <section class="bg-bone border-b border-rule">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 pt-16 pb-12 sm:pt-20 sm:pb-16">
+        <p class="text-xs font-mono uppercase tracking-[0.2em] text-teal mb-2">Haii Lab Teaching</p>
+        <h1 class="font-display text-4xl sm:text-6xl font-medium tracking-tight text-ink">Teaching &amp; Modules</h1>
+        <p class="text-base sm:text-lg text-muted max-w-3xl mt-3 leading-relaxed">
+          Haii Lab's teaching across <strong class="text-ink">Newcastle University</strong> and <strong class="text-ink">Durham University</strong> is led by <a href="lei_shi.html" class="text-teal font-medium hover:underline">Dr Lei Shi</a> (FHEA) with contributions from lab researchers supporting practical labs, tutorials, demonstrations, guest sessions, and project supervision.
+        </p>
+        <p class="text-xs sm:text-sm text-subtle mt-4">
+          Looking for Dr Lei Shi's complete historical teaching record (including Liverpool, Warwick, Sarajevo, ZSTU, and Zhejiang University)? View it on <a href="lei_shi.html" class="text-teal font-medium hover:underline">Dr Lei Shi's CV page →</a>
+        </p>
+      </div>
     </section>
 
-    <section>
-        <h2 class="text-center mt-5 mb-4">Past Modules</h2>
-        <div class="container">
-            <div class="card mb-3">
-                <div class="row mb-5">
-                    <div class="col-lg-4 col-12">
-                        <h3>COMP2261: Artificial Intelligence - Machine Learning</h3>
-                    </div>
-                    <div class="col-lg-8 col-12">
-                        <p>Designed as a submodule of COMP2261: Artificial Intelligence, this course was specifically tailored for second-year Computer Science undergraduate students at Durham University.</p>
-                        <h5>Key Topics</h5>
-                        <ul>
-                            <li>Philosophy behind machine learning</li>
-                            <li>Fundamental concepts in machine learning</li>
-                            <li>Machine learning workflow</li>
-                            <li>Defining machine learning tasks</li>
-                            <li>Data preparation</li>
-                            <li>Model selection and evaluation</li>
-                            <li>Implement machine learning algorithms using Python and scikit-learn</li>
-                            <li>Interpreting results</li>
-                        </ul>
-                        <h5>Expected Learning Cutcomes</h5>
-                        <ul>
-                            <li>Understand key principles of ML for use in managing dataset and building models</li>
-                            <li>Understand differences between supervised learning and unsupervised learning </li>
-                            <li>Understand the math behind ML models and algorithms</li>
-                            <li>Be able to select and implement appropriate learning algorithms for real-life problems</li>
-                            <li>Be able to train, optimise, evaluate, and compare ML models</li>
-                            <li>Be able to scientifically report the result of machine learning projects</li>
-                        </ul>
-                        <p><a target="_blank" href="https://www.durham.ac.uk/study/modules/undergraduate/comp2261.php">Link</a> to DU module catelogue.</p>
-                    </div>
-                </div>
-                <div class="row mb-5">
-                    <div class="col-lg-4 col-12">
-                        <h3>COMP3647: Human-AI Interaction Design</h3>
-                    </div>
-                    <div class="col-lg-8 col-12">
-                        <p>Designed as an optional module for third-year Computer Science undergraduate students at Durham University.</p>
-                        <h5>Key Topics</h5>
-                        <ul>
-                            <li>AI and User Experience</li>
-                            <li>Human-Centred AI Design</li>
-                            <li>Human-AI Communication Channels</li>
-                            <li>Inclusive Design and Digital Accessibility</li>
-                            <li>Explainable AI and Building Trust</li>
-                            <li>Privacy and Security Considerations</li>
-                            <li>Affective Design for Interactive AI</li>
-                            <li>Psychophysical Methods</li>
-                            <li>Ambient Intelligence</li>
-                            <li>Applications (e.g., gaming, healthcare, education, finance, automotive vehicles, etc.)</li>
-                        </ul>
-                        <h5>Expected Learning Cutcomes</h5>
-                        <ul>
-                            <li>Understand impacts of interactive AI system design on user experience</li>
-                            <li>Understand concepts and principles of Human-AI interaction design</li>
-                            <li>Be able to apply concepts and principles of Human-AI interaction design</li>
-                            <li>Be able to conduct experiments for assessing interactive AI systems</li>
-                            <li>Be able to propose interactive AI solutions to real-world problems</li>
-                            <li>Be aware of ethical and societal considerations in building interactive AI systems</li>
-                        </ul>
-                        <p><a target="_blank" href="https://www.durham.ac.uk/study/modules/undergraduate/comp3647.php">Link</a> to DU module catelogue.</p>
-                    </div>
-                </div>
-            </div>
+    <section class="bg-white border-b border-rule">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 py-16 space-y-8">
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <p class="text-xs font-mono uppercase tracking-[0.18em] text-teal mb-1">Current &amp; Recent Syllabi</p>
+            <h2 class="font-display text-3xl sm:text-4xl font-medium text-ink">Featured Modules</h2>
+          </div>
+          <a href="https://haii-lab.github.io/teaching.html" target="_blank" rel="noopener noreferrer" class="text-sm font-medium text-teal hover:underline">Haii Lab Teaching Archive ↗</a>
         </div>
+        <div id="teachingCurrent"></div>
+        <p class="text-xs font-mono uppercase tracking-[0.18em] text-subtle pt-4">Durham University Modules</p>
+        <div id="teachingPast" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+      </div>
     </section>
 
-    <footer>&copy; 2026 Haii Lab</footer>
+    <section class="bg-bone border-b border-rule">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 py-16 space-y-6">
+        <div>
+          <p class="text-xs font-mono uppercase tracking-[0.18em] text-teal mb-1">Newcastle &amp; Durham</p>
+          <h2 class="font-display text-3xl font-medium text-ink">Lab Teaching Contributions</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-sm">
+          <div class="rounded-2xl bg-white border border-rule p-6 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-display text-xl font-medium text-ink">Newcastle University</h3>
+              <span class="px-2.5 py-0.5 rounded-full bg-teal/10 text-teal text-[11px] font-mono">2022-Present</span>
+            </div>
+            <p class="text-xs text-subtle">Led by Dr Lei Shi with lab members contributing to labs, seminars, marking, and project supervision.</p>
+            <ul class="space-y-1.5 text-xs text-muted list-disc pl-4">
+              <li>Module Lead, <strong>CSC8611</strong> Human-AI Interaction &amp; Futures (MSc HCI, 20-40 PGT/year, since 2023)</li>
+              <li>Lecturer, <strong>CSC3094</strong> UG Project (~310 UG/year, 2025-26)</li>
+              <li>Co-developing <strong>MSc Human-Centred AI</strong> (first cohort 2027)</li>
+              <li>Supervisor, MSc Capstone Software Eng Apprentices (6 PGT/year, 2023-25) &amp; UG/MSc dissertations (since 2023)</li>
+            </ul>
+          </div>
+          <div class="rounded-2xl bg-white border border-rule p-6 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-display text-xl font-medium text-ink">Durham University</h3>
+              <span class="px-2.5 py-0.5 rounded-full bg-bone border border-rule text-muted text-[11px] font-mono">2019-2022</span>
+            </div>
+            <p class="text-xs text-subtle">Led by Dr Lei Shi with Haii Lab doctoral and postgraduate contributors supporting tutorials and workshops.</p>
+            <ul class="space-y-1.5 text-xs text-muted list-disc pl-4">
+              <li>Module Lead, <strong>COMP3647</strong> Human-AI Interaction Design (40-70 UG/year, 2021-22)</li>
+              <li>Module Lead, <strong>COMP2261</strong> AI/Machine Learning (130-220 UG/year, 2019-22)</li>
+              <li>Lecturer, <strong>BUSI4R015</strong> Retail Science (50-60 PGT/year, 2019-21)</li>
+              <li>UG &amp; PG dissertation supervision across Computing (2019-22)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    <script src="assets/web/assets/jquery/jquery.min.js"></script>
-    <script src="assets/bootstrap/js/bootstrap.min.js"></script>
-    <script src="assets/tether/tether.min.js"></script>
-    <script src="assets/smoothscroll/smooth-scroll.js"></script>
-    <script src="assets/dropdown/js/nav-dropdown.js"></script>
-    <script src="assets/dropdown/js/navbar-dropdown.js"></script>
-    <script src="assets/touchswipe/jquery.touch-swipe.min.js"></script>
-    <script src="assets/theme/js/script.js"></script>
+    <section id="training" class="bg-white border-b border-rule">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 py-16 space-y-6">
+        <div class="space-y-1.5">
+          <p class="text-xs font-mono uppercase tracking-[0.18em] text-subtle">Short-Term &amp; Executive</p>
+          <h2 class="text-ink">Training Programmes</h2>
+          <p class="text-sm text-muted max-w-3xl">Visiting-student and specialist training programmes hosted by Haii Lab at the School of Computing, Newcastle University.</p>
+        </div>
+        <div id="trainingProgrammesGrid" class="grid grid-cols-1 gap-4"></div>
+      </div>
+    </section>
+  </main>
 
-    <div id="scrollToTop" class="scrollToTop mbr-arrow-up"><a style="text-align: center;"><i class="mbr-arrow-up-icon mbr-arrow-up-icon-cm cm-icon cm-icon-smallarrow-up"></i></a></div>
+  <footer class="bg-white border-t border-rule">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 py-9 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-subtle">
+      <span>© 2026 Haii Lab (Human-AI Interaction Lab) · School of Computing, Urban Sciences Building, Newcastle Helix, NE4 5TG, UK</span>
+      <div class="flex flex-wrap items-center gap-5">
+        <a href="haii_lab.html" class="hover:text-teal">About</a>
+        <a href="projects.html" class="hover:text-teal">Research</a>
+        <a href="publications.html" class="hover:text-teal">Publications</a>
+        <a href="teaching.html" class="hover:text-teal">Teaching</a>
+        <a href="people.html" class="hover:text-teal">People</a>
+        <a href="lei_shi.html" class="hover:text-teal">Dr Lei Shi</a>
+        <a href="https://profiles.ncl.ac.uk/lei.shi" target="_blank" rel="noopener noreferrer" class="hover:text-teal">Newcastle Profile</a>
+      </div>
+    </div>
+  </footer>
+  <div id="toast" class="fixed bottom-6 right-6 z-50 hidden rounded-full bg-teal text-white px-4 py-2 text-xs shadow-md">
+    <span id="toastText"></span>
+  </div>
+  <script src="js/common.js"></script>
+  <script src="js/teaching.js"></script>
 </body>
-
 </html>
